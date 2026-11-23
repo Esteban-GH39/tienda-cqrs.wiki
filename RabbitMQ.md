@@ -1,6 +1,6 @@
 # RabbitMQ
 
-Es la misma idea del proyecto NBA (exchanges, colas, bindings y routing keys), aplicada a pedidos. Spring crea todo al arrancar (`MensajeriaConfig`).
+(exchanges, colas, bindings y routing keys), aplicada a pedidos. Spring crea todo al arrancar (`MensajeriaConfig`).
 
 ## Exchanges y colas
 
